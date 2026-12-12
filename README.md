@@ -7,7 +7,7 @@
 
 <div align="center">
   
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=CS+Student+%7C+Always+Curious;C%2B%2B+%26+Long-Life-Learner)
+  ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=CS+Student+%7C+Always+Curious;C%2B%2B+%26+Long-Life-Learner)
   
 </div>
 
@@ -54,15 +54,15 @@ Seorang mahasiswa yang passionate dalam pemrograman dan terus belajar hal-hal ba
 <table>
 <tr>
 <td valign="center">
-<img src="https://github-readme-stats-omega-orpin-84.vercel.app/api?username=NabilMShandy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api?username=NabilMShandy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="100%" />
 </td>
 <td valign="top" width="50%">
-<img src="https://github-readme-stats-omega-orpin-84.vercel.app/api/top-langs/?username=NabilMShandy&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NabilMShandy&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" width="100%" />
 </td>
 </tr>
 </table>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=NabilMShandy&theme=tokyonight&hide_border=true" width="70%" />
+<img src="https://streak-stats.demolab.com/?user=NabilMShandy&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
 
@@ -73,7 +73,7 @@ Seorang mahasiswa yang passionate dalam pemrograman dan terus belajar hal-hal ba
 <div align="center">
   
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nabil-muhammad-shandy-5a8698340/)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://nmuhammadshandy@gmail.com)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nmuhammadshandy@gmail.com)
   [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/n4bilms)
 
 
@@ -106,7 +106,7 @@ Seorang mahasiswa yang passionate dalam pemrograman dan terus belajar hal-hal ba
   
   **💙 Thanks for visiting! 💙**
 
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=See+ya!)
+  ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=See+ya!)
   
 </div>
 
