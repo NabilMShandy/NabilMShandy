@@ -1,123 +1,84 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=140" alt="Header Wave" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,100:2E9EF7&height=200&section=header&text=Nabil%20Muhammad%20Shandy&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Computer%20Science%20Student&descAlignY=56" width="100%" alt="Nabil Muhammad Shandy, Computer Science Student" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=CS+Student+%7C+Always+Curious;C%2B%2B+%26+Lifelong+Learner;Exploring+Data+%26+Software+Dev" alt="CS Student, Always Curious" />
+
+<p>
+  <a href="https://www.linkedin.com/in/nabil-muhammad-shandy-5a8698340/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:nmuhammadshandy@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/n4bilms"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+
 </div>
-
-# 👋 Halo, selamat datang di profil saya
-
-<div align="center">
-
-  ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=CS+Student+%7C+Always+Curious;C%2B%2B+%26+Lifelong+Learner;Exploring+Data+%26+Software+Dev)
-
-</div>
-
----
 
 ## 🚀 Tentang Saya
 
-Mahasiswa Ilmu Komputer yang tertarik pada pemrograman, pengolahan data, dan pengembangan perangkat lunak. Saat ini saya aktif mengasah kemampuan di bidang analisis data menggunakan Python serta membangun proyek berbasis desktop, web, dan terminal.
+Halo! 👋 Saya mahasiswa Ilmu Komputer yang tertarik pada pemrograman, pengolahan data, dan pengembangan perangkat lunak. Saat ini saya aktif mengasah kemampuan analisis data menggunakan Python serta membangun proyek berbasis desktop, web, dan terminal.
 
-- 💻 **Bahasa**: C++, Python, Java, JavaScript, PHP, dan SQL
-- 📊 **Fokus Saat Ini**: Data Analysis dengan Python & pengolahan citra digital
-- 🌱 **Minat**: Data Science, Software Development, Artificial Intelligence
-- ⚡ **Fun Fact**: *"Kode yang baik adalah kode yang bisa dipahami orang lain."*
-
----
+| | |
+|---|---|
+| 💻 **Bahasa** | C++, Python, Java, JavaScript, TypeScript, PHP, Go, Kotlin, SQL |
+| 📊 **Fokus saat ini** | Data analysis dengan Python & pengolahan citra digital |
+| 🌱 **Minat** | Data Science, Software Development, Artificial Intelligence |
+| ⚡ **Fun fact** | *"Kode yang baik adalah kode yang bisa dipahami orang lain."* |
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-### 🧑‍💻 Code
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+**Bahasa**
 
-### 📊 Data Science & Analysis
+<img src="https://skillicons.dev/icons?i=cpp,py,java,js,ts,php,go,kotlin,html,css&perline=8" alt="C++, Python, Java, JavaScript, TypeScript, PHP, Go, Kotlin, HTML, CSS" />
+
+**Framework & Library**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,bootstrap,laravel,fastapi,flask,spring&perline=8" alt="React, Next.js, Node.js, Express, Tailwind CSS, Bootstrap, Laravel, FastAPI, Flask, Spring" />
+
+**Database & Backend Service**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis,supabase,firebase&perline=8" alt="MySQL, PostgreSQL, MongoDB, SQLite, Redis, Supabase, Firebase" />
+
+**Data Science & AI**
+
+<img src="https://skillicons.dev/icons?i=sklearn,opencv,tensorflow,pytorch&perline=8" alt="scikit-learn, OpenCV, TensorFlow, PyTorch" />
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### 🧩 Frameworks & Build
 ![JavaFX](https://img.shields.io/badge/JavaFX-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-### 🔧 Tools & Environment
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-1F6FEB?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,maven,vite,postman,figma&perline=8" alt="Git, GitHub, Docker, VS Code, Linux, Maven, Vite, Postman, Figma" />
 
 </div>
-
----
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<table>
-  <tr>
-    <td valign="middle" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=NabilMShandy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="100%" alt="GitHub Stats" />
-    </td>
-    <td valign="middle" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NabilMShandy&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" width="100%" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=NabilMShandy&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NabilMShandy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 
-<img src="https://streak-stats.demolab.com/?user=NabilMShandy&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=NabilMShandy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
-
----
-
-## 📫 Hubungi Saya
-
-<div align="center">
-
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nabil-muhammad-shandy-5a8698340/)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nmuhammadshandy@gmail.com)
-  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/n4bilms)
-
-</div>
-
----
 
 ## 💡 Quote Favorit
 
-<div align="center">
-
-  ![Dijkstra Quote](https://img.shields.io/badge/Edsger_W._Dijkstra-Simplicity_is_prerequisite_for_reliability.-00599C?style=for-the-badge&logo=googlescholar&logoColor=white)
-
-</div>
-
----
+> *"Simplicity is prerequisite for reliability."*
+> Edsger W. Dijkstra
 
 <div align="center">
 
-  ### ⭐ Jangan lupa berikan star pada repository yang Anda suka!
+### ⭐ Jangan lupa berikan star pada repository yang Anda suka!
 
-  ![Stars](https://img.shields.io/github/stars/NabilMShandy?style=flat)
+![Stars](https://img.shields.io/github/stars/NabilMShandy?style=for-the-badge&color=2E9EF7)
 
-</div>
+**💙 Thanks for visiting! See ya!**
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,100:2E9EF7&height=120&section=footer" width="100%" alt="" />
 
-<div align="center">
-
-  **💙 Thanks for visiting! 💙**
-
-  ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=See+ya!)
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=140" alt="Footer Wave" />
 </div>
