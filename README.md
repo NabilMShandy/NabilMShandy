@@ -19,7 +19,7 @@ Halo! 👋 Saya mahasiswa Ilmu Komputer yang tertarik pada pemrograman, pengolah
 | | |
 |---|---|
 | 💻 **Bahasa** | C++, Python, Java, JavaScript, TypeScript, PHP, Go, Kotlin, SQL |
-| 📊 **Fokus saat ini** | Data analysis dengan Python & pengolahan citra digital |
+| 📊 **Fokus saat ini** | Data analysis dengan Python, pemrograman backend, dan sedang mengeksplor web 💻 |
 | 🌱 **Minat** | Data Science, Software Development, Artificial Intelligence |
 | ⚡ **Fun fact** | *"Kode yang baik adalah kode yang bisa dipahami orang lain."* |
 
